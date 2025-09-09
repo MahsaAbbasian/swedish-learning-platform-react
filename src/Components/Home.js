@@ -1,6 +1,10 @@
 // src/Components/Home.js
 import React from 'react';
-import './Home.css'; // Optional: For any specific styles if separated
+import './Home.css'; 
+import readingCha from '../assets/readingCha.png';
+import writingCha from '../assets/writtingcha.png';
+import wordList from '../assets/wordList.png';
+import speakingCha from '../assets/speakingcha.png';
 
 function Home() {
     return (
@@ -27,29 +31,24 @@ function Home() {
             <main>
                 <div className="learning-container">
                     <div id="reading" className="learning-section">
-                        <img src="img/readingCha.PNG" alt="Learn Swedish" className="learning-image" />
+                        <img src={readingCha} alt="Learn Swedish" className="learning-image" />
                         <h2>Reading</h2>
                         <p>Improve your comprehension with engaging texts.</p>
                         <a href="/reading" className="cta-button">Start Reading</a>
                     </div>
                     <div id="writing" className="learning-section">
-                        <img src="img/writingcha.PNG" alt="Learn Swedish" className="learning-image" />
+                        <img src={writingCha} alt="Learn Swedish" className="learning-image" />
                         <h2>Writing</h2>
                         <p>Enhance your writing skills with various exercises.</p>
                         <a href="/writing" className="cta-button">Start Writing</a>
                     </div>
                     <div id="WordList" className="learning-section">
-                        <img src="img/wordList.png" alt="Learn Swedish" className="learning-image" />
+                        <img src={wordList} alt="Learn Swedish" className="learning-image" />
                         <h2>Word List</h2>
                         <p>Practice your vocabulary comprehension with these word lists.</p>
                         <a href="/listening" className="cta-button">Explore Word Lists</a>
                     </div>
-                    <div id="speaking" className="learning-section">
-                        <img src="img/speakingcha.PNG" alt="Learn Swedish" className="learning-image" />
-                        <h2>Speaking</h2>
-                        <p>Develop your speaking skills through conversation practice.</p>
-                        <a href="/speaking" className="cta-button">Start Speaking</a>
-                    </div>
+                   
                 </div>
             </main>
 

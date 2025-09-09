@@ -1,54 +1,50 @@
-// src/Components/Stories/Story3.js
 import React from 'react';
-import '../Flashcards.css';
+import StoryTemplate from '../StoryTemplate';
 
 function Story3() {
-    return (
-        <div>
-            <nav>
-                <ul>
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/reading">Reading</a></li>
-                    <li><a href="/flashcards">Flashcards</a></li>
-                    <li><a href="/quiz">Quiz</a></li>
-                    <li><a href="/game">Game</a></li>
-                </ul>
-            </nav>
+  const storyTitle = "Mystery i Lägenhet 13: Säsong 1, Kapitel 3";
+  const chapterTitle = "Kapitel 3: En Märklig Upptäckt";
+  const storyContent = [
+    "Senare den dagen, medan de utforskade lägenheten, hittade de en dold dörr i hörnet av vardagsrummet. Den var liten, nästan omöjlig att upptäcka.",
+    "'Ska vi öppna den?' frågade Elias.",
+    "'Självklart!' svarade Johan, nyfikenheten tog överhand.",
+    "Bakom dörren fann de ett litet, dammigt och mörkt rum. Mitt i rummet stod en gammal kista.",
+    "Johan öppnade den försiktigt och avslöjade en hög med gamla brev, fotografier och några småsaker från vad som verkade vara 1960-talet.",
+    "'Vad är det här?' sade Elias och plockade upp ett av breven.",
+    "När de läste breven upptäckte de en historia om en familj som en gång bott i lägenheten. De hade flyttat in med glädje, men snart börjat uppleva konstiga händelser—saker som rörde sig av sig själva, konstiga ljud på natten, och föremål som försvann.",
+    "Det sista brevet antydde att familjen lämnat hastigt, men förklarade inte varför."
+  ];
 
-            <div className="story-content">
-                <h2>Mystery i Lägenhet 13: Säsong 1, Avsnitt 3</h2>
-                <h3>Kapitel 3: En Märklig Upptäckt</h3>
-                <img src="/img/story3/storyImg.PNG" alt="Johan and Elias" className="story-image" />
-                <p>
-                    Senare den dagen, medan de <span className="tooltip">utforskade<span className="tooltiptext">explored / بررسی کردند / استكشاف</span></span> 
-                    lägenheten, <span className="tooltip">hittade<span className="tooltiptext">found / وجدوا / پیدا کردند</span></span> de en dold dörr...
-                </p>
-                {/* Add additional story content here */}
+  const flashcards = [
+    { word: "utforskade", meaning: "explored / بررسی کردند / استكشاف" },
+    { word: "hittade", meaning: "found / پیدا کردند / وجدوا" },
+    { word: "dörr", meaning: "door / در / باب" },
+    { word: "liten", meaning: "small / کوچک / صغير" },
+    { word: "upptäcka", meaning: "discover / کشف کردن / اكتشاف" },
+    { word: "öppna", meaning: "open / باز کردن / فتح" }
+  ];
 
-                <h2>Flashcards för Mystery i Lägenhet 13: Säsong 1, Kapitel 3</h2>
-                <div className="flashcard-container">
-                    <div className="flashcard" data-word="utforskade">
-                        <div className="front">utforskade</div>
-                        <div className="back">explored / بررسی کردند / استكشاف</div>
-                    </div>
-                    <div className="flashcard" data-word="dörr">
-                        <div className="front">dörr</div>
-                        <div className="back">door / باب / در</div>
-                    </div>
-                    {/* Add additional flashcards here */}
-                </div>
-            </div>
+  const quizQuestions = [
+    {
+      text: "Vad fann Johan och Elias bakom den dolda dörren?",
+      options: [
+        { value: "a", label: "a) Ett stort rum" },
+        { value: "b", label: "b) Ett litet, dammigt rum" },
+        { value: "c", label: "c) En trädgård" },
+        { value: "d", label: "d) Ett kök" }
+      ]
+    }
+  ];
 
-            <footer>
-                <p>Page created by Mahsa Abbasian. All rights reserved © 2024</p>
-                <div className="footer-links">
-                    <a href="mailto:mahsa.abbasian@outlook.com">Contact Email</a> |
-                    <a href="https://www.linkedin.com/in/mahsa-abbasian-a893b44b/">LinkedIn Account</a> |
-                    <a href="https://github.com/MahsaAbbasian">GitHub Account</a>
-                </div>
-            </footer>
-        </div>
-    );
+  return (
+    <StoryTemplate
+      storyTitle={storyTitle}
+      chapterTitle={chapterTitle}
+      storyContent={storyContent}
+      flashcards={flashcards}
+      quizQuestions={quizQuestions}
+    />
+  );
 }
 
 export default Story3;

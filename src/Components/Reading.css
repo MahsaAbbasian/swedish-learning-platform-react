@@ -1,0 +1,86 @@
+.content {
+  text-align: center; /* Center the content at the top */
+  margin-bottom: 30px; /* Add space between the text and the story boxes */
+}
+.text-container {
+  max-width: 1200px; /* Same max-width as story-container */
+  margin: 0 auto 30px auto; /* Center the text and add margin below */
+  width: 95%; /* Matches the width of story-container */
+  text-align: left; /* Center the text inside the container */
+}
+.text-container h1 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #006db3; /* Same color as the story-box border */
+  margin-bottom: 20px;
+}
+
+.text-container p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 30px;
+  max-width: 100%; 
+  width: 100%;
+  text-align: left;
+}
+
+
+/* Story container to hold the story boxes */
+.story-container {
+  display: flex; /* Flexbox layout */
+  flex-wrap: wrap; /* Allows items to wrap to the next line if needed */
+  justify-content: space-between; /* Centers items and adds space around them */
+  gap: 20px; /* Adds space between each story box */
+  margin: 20px auto; /* Centers the container and adds space at the top and bottom */
+  width: 95%; /* Make the container take most of the page width */
+  max-width: 1200px; /* Limit the maximum width to prevent overflow */
+}
+.story-box {
+  flex: 1 0 calc(50% - 10px); /* Two items per row: 50% width minus the gap */
+  max-width: calc(50% - 10px); /* Ensure max-width aligns with two columns */
+  margin: 10px 0; /* Adjust space between rows */
+  padding: 15px;
+  border: 2px solid #006db3;
+  border-radius: 10px;
+  background-color: #006db3; /* Keep your background color */
+  box-sizing: border-box; /* Include padding and borders in the width calculation */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+  
+  /* Hover effect for story-box */
+  .story-box:hover {
+    transform: translateY(-10px); /* Moves box up slightly when hovered */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Deepens shadow when hovered */
+  }
+  
+  /* Style for images inside the story box */
+  .story-box img {
+    width: 100%; /* Full width of the box */
+    height: auto; /* Maintain aspect ratio */
+    border-bottom: 2px solid #006db3; /* Border between image and text */
+    border-radius: 10px 10px 0 0; /* Rounded corners on top */
+  }
+  
+  /* Text inside story box */
+  .story-box h3 {
+    font-size: 18px; /* Slightly larger font for readability */
+    color: azure; /* Darker text color */
+    margin-top: 15px; /* More space between image and text */
+  }
+  @media (max-width: 768px) {
+    .story-box {
+      flex: 1 0 100%; /* Stack one on top of the other */
+      max-width: 100%; /* Full width on smaller devices */
+    }
+  }
+  @media (max-width: 500px) {
+    .story-box{
+      flex: 1 0 100%;
+      max-width: 100%;
+    }
+    
+  }
+  

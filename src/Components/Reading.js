@@ -1,7 +1,13 @@
-// src/Components/Reading.js
 import React from 'react';
 import { Link } from 'react-router-dom';
-import './Flashcards.css';
+import './Home.css';
+import './Reading.css';
+import story1Img from '../assets/img/story1/frontImg.PNG';
+import story2Img from '../assets/img/story2/frontPage.PNG';
+import story3Img from '../assets/img/story3/frontImg.PNG';
+import story4Img from '../assets/img/story4/frontImg.PNG';
+import story5Img from '../assets/img/story5/frontImg.PNG';
+
 
 function Reading() {
     return (
@@ -17,43 +23,45 @@ function Reading() {
             </nav>
 
             <div className="content">
+                <div className="text-container">
                 <h1>Reading</h1>
                 <p>
                     In this section, there are lots of different level stories that you can
                     start one by one and practice the Swedish language in the form of a
                     story. Later, you can see and practice vocabulary as a next level.
                 </p>
+                </div>
 
                 <div className="story-container">
-                    <a href="stories/story1.html" className="story-box">
-                        <img src="../img/story1/frontImg.PNG" alt="Story 1" />
+                    <Link to="/story1" className="story-box">
+                        <img src={story1Img} alt="Story 1" />
                         <h3>Mystery in Apartment 13<br />Kapitel 1</h3>
                         <h3>Sökandet och Upptäckten</h3>
-                    </a>
+                    </Link>
 
-                    <a href="stories/story2.html" className="story-box">
-                        <img src="../img/story2/frontPage.PNG" alt="Story 2" />
+                    <Link to="/story2" className="story-box">
+                        <img src={story2Img} alt="Story 2" />
                         <h3>Mystery in Apartment 13 <br />Kapitel 2</h3>
                         <h3>Märkliga Saker Börjar Hända</h3>
-                    </a>
+                    </Link>
 
-                    <a href="stories/story3.html" className="story-box">
-                        <img src="../img/story3/frontImg.PNG" alt="Story 3" />
+                    <Link to="/story3" className="story-box">
+                        <img src={story3Img} alt="Story 3" />
                         <h3>Mystery in Apartment 13<br />Kapitel 3</h3>
                         <h3>En Märklig Upptäckt</h3>
-                    </a>
+                    </Link>
 
-                    <a href="stories/story4.html" className="story-box">
-                        <img src="../img/story4/frontImg.PNG" alt="Story 4" />
+                    <Link to="/story4" className="story-box">
+                        <img src={story4Img} alt="Story 4" />
                         <h3>Mystery in Apartment 13 - Kapitel 4</h3>
                         <h3>Löser Mysteriet</h3>
-                    </a>
+                    </Link>
 
-                    <a href="stories/story5.html" className="story-box">
-                        <img src="../img/story5/frontImg.PNG" alt="Story 5" />
+                    <Link to="/story5" className="story-box">
+                        <img src={story5Img} alt="Story 5" />
                         <h3>Mystery in Apartment 13<br />Kapitel 5</h3>
                         <h3>Säsongens Final—Sanning eller Myt</h3>
-                    </a>
+                    </Link>
                 </div>
             </div>
 

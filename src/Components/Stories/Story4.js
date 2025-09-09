@@ -1,54 +1,51 @@
-// src/Components/Stories/Story4.js
 import React from 'react';
-import '../Flashcards.css';
+import StoryTemplate from '../StoryTemplate';
 
 function Story4() {
-    return (
-        <div>
-            <nav>
-                <ul>
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/reading">Reading</a></li>
-                    <li><a href="/flashcards">Flashcards</a></li>
-                    <li><a href="/quiz">Quiz</a></li>
-                    <li><a href="/game">Game</a></li>
-                </ul>
-            </nav>
+  const storyTitle = "Mystery i Lägenhet 13: Säsong 1, Kapitel 4";
+  const chapterTitle = "Kapitel 4: Löser Mysteriet";
+  const storyContent = [
+    "'Kanske var det det som fru Ulla pratade om,' sade Elias. 'Familjen måste ha lämnat i all hast.'",
+    "'Ja, men varför?' undrade Johan, förvirrad.",
+    "Just då hördes ett högt dunk från det dolda rummet. Båda hoppade till.",
+    "Elias gick försiktigt fram och såg att en bok hade ramlat från hyllan. Men när han plockade upp den, märkte han en nyckel gömd mellan sidorna.",
+    "'Titta på det här,' sade han och visade Johan nyckeln.",
+    "'Vart tror du att den leder?' funderade Johan högt.",
+    "De letade runt i det lilla dolda rummet och sökte efter en ledtråd om vad nyckeln kunde öppna.",
+    "Till slut märkte de en liten låda gömd bakom den gamla kistan. Nyckeln passade perfekt.",
+    "Inuti lådan fann de ett brev adresserat till 'framtida hyresgäster.' Brevet förklarade att lägenheten var säker, men att det fanns en gammal vidskepelse om kakor. Om en kaka levererades av en granne, måste den ätas helt för att undvika otur."
+  ];
 
-            <div className="story-content">
-                <h2>Mystery i Lägenhet 13: Säsong 1, Avsnitt 4</h2>
-                <h3>Kapitel 4: Löser Mysteriet</h3>
-                <img src="/img/story4/StoryImg.PNG" alt="Johan and Elias" className="story-image" />
-                <p>
-                    "Kanske var det det som <span className="tooltip">fru Ulla<span className="tooltiptext">Mrs. Ulla / خانم اوللا / السيدة أولا</span></span> pratade om," 
-                    sade Elias. "Familjen måste ha <span className="tooltip">lämnat<span className="tooltiptext">left / ترک کردند / غادروا</span></span> hastigt."
-                </p>
-                {/* Add additional story content here */}
+  const flashcards = [
+    { word: "Ulla", meaning: "Proper Name / نام / الاسم" },
+    { word: "sade", meaning: "said / گفت / قال" },
+    { word: "lämnat", meaning: "left / ترک کردند / غادروا" },
+    { word: "undrade", meaning: "wondered / تعجب کرد / تساءل" },
+    { word: "nyckel", meaning: "key / کلید / مفتاح" },
+    { word: "låda", meaning: "box / جعبه / صندوق" }
+  ];
 
-                <h2>Flashcards för Mystery i Lägenhet 13: Säsong 1, Kapitel 4</h2>
-                <div className="flashcard-container">
-                    <div className="flashcard" data-word="Ulla">
-                        <div className="front">Ulla</div>
-                        <div className="back">Proper Name / نام خاص / اسم علم</div>
-                    </div>
-                    <div className="flashcard" data-word="sade">
-                        <div className="front">sade</div>
-                        <div className="back">said / گفت / قال</div>
-                    </div>
-                    {/* Add additional flashcards here */}
-                </div>
-            </div>
+  const quizQuestions = [
+    {
+      text: "Vad hittade Elias gömd mellan sidorna i boken?",
+      options: [
+        { value: "a", label: "a) En nyckel" },
+        { value: "b", label: "b) Ett brev" },
+        { value: "c", label: "c) Ett gammalt foto" },
+        { value: "d", label: "d) En karta" }
+      ]
+    }
+  ];
 
-            <footer>
-                <p>Page created by Mahsa Abbasian. All rights reserved © 2024</p>
-                <div className="footer-links">
-                    <a href="mailto:mahsa.abbasian@outlook.com">Contact Email</a> |
-                    <a href="https://www.linkedin.com/in/mahsa-abbasian-a893b44b/">LinkedIn Account</a> |
-                    <a href="https://github.com/MahsaAbbasian">GitHub Account</a>
-                </div>
-            </footer>
-        </div>
-    );
+  return (
+    <StoryTemplate
+      storyTitle={storyTitle}
+      chapterTitle={chapterTitle}
+      storyContent={storyContent}
+      flashcards={flashcards}
+      quizQuestions={quizQuestions}
+    />
+  );
 }
 
 export default Story4;
